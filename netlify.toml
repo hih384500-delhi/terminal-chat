@@ -1,0 +1,8 @@
+[build]
+  publish = "public"
+
+# Handle Single Page Application routing
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
